@@ -13,12 +13,12 @@ name: Container
 on:
   pull_request:
   push:
-    branches: [master]
+    branches: [master, "build/**"]
     tags: ['v*.*.*']
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: altinity/s3gc
+  IMAGE_NAME: boristyshkevich/s3gc
 
 jobs:
   test:
